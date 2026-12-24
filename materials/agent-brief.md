@@ -60,7 +60,7 @@ dissolve a list into a paragraph, or drop a component to fit.
   are quoted ONLY from the map's canon table, exactly as written there (one decimal).
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported" on the page.
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. No Chinese terms needed on these pages.
 - Titles, widget ids and class names must not collide with siblings. Banned titles: "A system you
   keep", "The one-page marketing plan", "Is it worth the time?", "Where your week actually goes",
